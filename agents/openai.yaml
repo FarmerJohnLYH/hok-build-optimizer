@@ -1,0 +1,13 @@
+interface:
+  display_name: 王者荣耀数值出装优化器
+  short_description: Version-aware hero and equipment build optimization
+  default_prompt: 使用 $hok-build-optimizer 获取最新版本数据并计算英雄的输出、生存和均衡出装。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -1,0 +1,392 @@
+{
+  "version": "S46 2026-12-29",
+  "as_of": "2026-12-30",
+  "status": "provisional",
+  "source_notes": [
+    "https://github.com/yzfly/wzry-atlas/commit/4addf1bd5fad55b77b99a1e8ef8ff7f54e52ae3a",
+    "https://github.com/Yuki6722/wzry-build-sim",
+    "https://www.taptap.cn/moment/886382893016811271",
+    "https://zh.moegirl.org.cn/zh-cn/王者荣耀:伏鹤"
+  ],
+  "base": {
+    "ad": 350,
+    "hp": 7000,
+    "armor": 350,
+    "magicDef": 170,
+    "physPen": 100
+  },
+  "items": [
+    {
+      "name": "暗影战斧",
+      "price": 2090,
+      "stats": {
+        "ad": 80,
+        "cdr": 10,
+        "hp": 500
+      },
+      "kind": "gear",
+      "source": "atlas@4addf1b + S45 structured crosscheck"
+    },
+    {
+      "name": "强者破军",
+      "price": 2540,
+      "stats": {
+        "ad": 150,
+        "cdr": 5
+      },
+      "kind": "gear",
+      "source": "atlas@4addf1b + S45 structured crosscheck"
+    },
+    {
+      "name": "碎星锤",
+      "price": 2080,
+      "stats": {
+        "ad": 90,
+        "hp": 700,
+        "moveSpeedPct": 7.5,
+        "physPenPct": 30
+      },
+      "kind": "gear",
+      "source": "atlas@4addf1b + S45 structured crosscheck"
+    },
+    {
+      "name": "泣血之刃",
+      "price": 2020,
+      "stats": {
+        "ad": 80,
+        "physVamp": 25,
+        "hp": 500
+      },
+      "kind": "gear",
+      "source": "atlas@4addf1b + S45 structured crosscheck"
+    },
+    {
+      "name": "寒霜袭侵",
+      "price": 2040,
+      "stats": {
+        "hp": 750,
+        "atkSpeed": 25,
+        "ad": 70
+      },
+      "kind": "gear",
+      "source": "atlas@4addf1b + S45 structured crosscheck"
+    },
+    {
+      "name": "末世",
+      "price": 2100,
+      "stats": {
+        "hp": 500,
+        "ad": 40,
+        "atkSpeed": 20,
+        "physVamp": 20
+      },
+      "kind": "gear",
+      "source": "atlas@4addf1b + S45 structured crosscheck"
+    },
+    {
+      "name": "宗师之力",
+      "price": 2100,
+      "stats": {
+        "ad": 55,
+        "critRate": 20,
+        "hp": 600,
+        "atkSpeed": 15
+      },
+      "kind": "gear",
+      "source": "atlas@4addf1b + S45 structured crosscheck"
+    },
+    {
+      "name": "纯净苍穹",
+      "price": 2140,
+      "stats": {
+        "ad": 80,
+        "cdr": 10,
+        "armor": 150
+      },
+      "kind": "gear",
+      "source": "atlas@4addf1b + S45 structured crosscheck"
+    },
+    {
+      "name": "血魔之怒",
+      "price": 2180,
+      "stats": {
+        "ad": 75,
+        "hp": 900
+      },
+      "kind": "gear",
+      "source": "atlas@4addf1b + S45 structured crosscheck"
+    },
+    {
+      "name": "冰痕之握",
+      "price": 2060,
+      "stats": {
+        "cdr": 10,
+        "armor": 300,
+        "ad": 55
+      },
+      "kind": "gear",
+      "source": "atlas@4addf1b + S45 structured crosscheck"
+    },
+    {
+      "name": "怒龙剑盾",
+      "price": 2040,
+      "stats": {
+        "hp": 1100,
+        "armor": 150,
+        "magicDef": 150
+      },
+      "kind": "gear",
+      "source": "atlas@4addf1b + S45 structured crosscheck"
+    },
+    {
+      "name": "暴烈之甲",
+      "price": 2050,
+      "stats": {
+        "armor": 210,
+        "hp": 1000,
+        "ad": 35
+      },
+      "kind": "gear",
+      "source": "atlas@4addf1b + S45 structured crosscheck"
+    },
+    {
+      "name": "反伤刺甲",
+      "price": 2020,
+      "stats": {
+        "ad": 45,
+        "armor": 300,
+        "hp": 700
+      },
+      "kind": "gear",
+      "source": "atlas@4addf1b + S45 structured crosscheck"
+    },
+    {
+      "name": "不祥征兆",
+      "price": 2020,
+      "stats": {
+        "armor": 300,
+        "hp": 1200
+      },
+      "kind": "gear",
+      "source": "atlas@4addf1b + S45 structured crosscheck"
+    },
+    {
+      "name": "不死鸟之眼",
+      "price": 2020,
+      "stats": {
+        "armor": 90,
+        "magicDef": 180,
+        "hp": 1350
+      },
+      "kind": "gear",
+      "source": "atlas@4addf1b + S45 structured crosscheck"
+    },
+    {
+      "name": "魔女斗篷",
+      "price": 2020,
+      "stats": {
+        "magicDef": 300,
+        "hp": 1100
+      },
+      "kind": "gear",
+      "source": "atlas@4addf1b + S45 structured crosscheck"
+    },
+    {
+      "name": "永夜守护",
+      "price": 2020,
+      "stats": {
+        "armor": 90,
+        "magicDef": 180,
+        "hp": 900,
+        "moveSpeedPct": 7.5
+      },
+      "kind": "gear",
+      "source": "atlas@4addf1b + S45 structured crosscheck"
+    },
+    {
+      "name": "极寒风暴",
+      "price": 2040,
+      "stats": {
+        "cdr": 20,
+        "hp": 600,
+        "armor": 240
+      },
+      "kind": "gear",
+      "source": "atlas@4addf1b + S45 structured crosscheck"
+    },
+    {
+      "name": "旭日初光",
+      "price": 2040,
+      "stats": {
+        "hp": 900,
+        "armor": 210,
+        "cdr": 10
+      },
+      "kind": "gear",
+      "source": "atlas@4addf1b + S45 structured crosscheck"
+    },
+    {
+      "name": "冰霜冲击",
+      "price": 2030,
+      "stats": {
+        "armor": 150,
+        "hp": 950,
+        "cdr": 7.5
+      },
+      "kind": "gear",
+      "source": "atlas@4addf1b + S45 structured crosscheck"
+    },
+    {
+      "name": "霸者重装",
+      "price": 2450,
+      "stats": {
+        "hp": 1800,
+        "armor": 180,
+        "magicDef": 90
+      },
+      "kind": "gear",
+      "source": "atlas@4addf1b + S45 structured crosscheck"
+    },
+    {
+      "name": "红莲斗篷",
+      "price": 2040,
+      "stats": {
+        "armor": 240,
+        "hp": 1350
+      },
+      "kind": "gear",
+      "source": "atlas@4addf1b + S45 structured crosscheck"
+    },
+    {
+      "name": "破魔刀",
+      "price": 2060,
+      "stats": {
+        "ad": 90,
+        "magicDef": 150,
+        "hp": 700
+      },
+      "kind": "gear",
+      "source": "atlas@4addf1b + S45 structured crosscheck"
+    },
+    {
+      "name": "逐风",
+      "price": 2080,
+      "stats": {
+        "ad": 50,
+        "hp": 600,
+        "atkSpeed": 30
+      },
+      "kind": "gear",
+      "source": "atlas@4addf1b + S45 structured crosscheck"
+    },
+    {
+      "name": "制裁之刃",
+      "price": 2080,
+      "stats": {
+        "ad": 75,
+        "physVamp": 20,
+        "atkSpeed": 30
+      },
+      "kind": "gear",
+      "source": "atlas@4addf1b + S45 structured crosscheck"
+    },
+    {
+      "name": "无尽战刃",
+      "price": 2060,
+      "stats": {
+        "ad": 120,
+        "critRate": 20
+      },
+      "kind": "gear",
+      "source": "atlas@4addf1b + S45 structured crosscheck"
+    },
+    {
+      "name": "影刃",
+      "price": 2040,
+      "stats": {
+        "ad": 45,
+        "atkSpeed": 35,
+        "critRate": 20,
+        "moveSpeedPct": 7.5
+      },
+      "kind": "gear",
+      "source": "atlas@4addf1b + S45 structured crosscheck"
+    },
+    {
+      "name": "闪电匕首",
+      "price": 2040,
+      "stats": {
+        "ad": 40,
+        "atkSpeed": 35,
+        "moveSpeedPct": 7.5
+      },
+      "kind": "gear",
+      "source": "atlas@4addf1b + S45 structured crosscheck"
+    },
+    {
+      "name": "抵抗之靴",
+      "price": 700,
+      "stats": {
+        "armor": 50,
+        "magicDef": 100,
+        "moveSpeed": 50,
+        "resilience": 25
+      },
+      "kind": "boots",
+      "source": "atlas@4addf1b + S45 structured crosscheck"
+    },
+    {
+      "name": "冷静之靴",
+      "price": 700,
+      "stats": {
+        "cdr": 15,
+        "moveSpeed": 50
+      },
+      "kind": "boots",
+      "source": "atlas@4addf1b + S45 structured crosscheck"
+    },
+    {
+      "name": "影忍之足",
+      "price": 700,
+      "stats": {
+        "magicDef": 50,
+        "armor": 120,
+        "moveSpeed": 50
+      },
+      "kind": "boots",
+      "source": "atlas@4addf1b + S45 structured crosscheck"
+    },
+    {
+      "name": "急速战靴",
+      "price": 700,
+      "stats": {
+        "atkSpeed": 20,
+        "moveSpeed": 50
+      },
+      "kind": "boots",
+      "source": "atlas@4addf1b + S45 structured crosscheck"
+    },
+    {
+      "name": "天衡剑",
+      "price": 2000,
+      "stats": {
+        "ad": 100,
+        "cdr": 7.5,
+        "hp": 650
+      },
+      "kind": "gear",
+      "source": "S46 official stats; price crosscheck secondary"
+    }
+  ],
+  "excluded_from_demo": [
+    "仁者破晓",
+    "名刀·司命",
+    "圣杯",
+    "时之预言",
+    "炽热支配",
+    "疾步之靴",
+    "痛苦面具",
+    "贤者的庇护",
+    "辉月"
+  ]
+}

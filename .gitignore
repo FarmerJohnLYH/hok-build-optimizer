@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+snapshots/
+catalog.json
+result.json
+.venv/
